@@ -1,44 +1,46 @@
 ﻿using UnityEngine;
 
-
-/// <summary>
-/// Manually teleport the player to a specific anchor
-/// </summary>
-public class TeleportPlayer : MonoBehaviour
+namespace Assignment2
 {
-    [Tooltip("The anchor the player is teleported to")]
-    public UnityEngine.XR.Interaction.Toolkit.Locomotion.Teleportation.TeleportationAnchor anchor = null;
-
-    [Tooltip("The provider used to request the teleportation")]
-    public UnityEngine.XR.Interaction.Toolkit.Locomotion.Teleportation.TeleportationProvider provider = null;
-
-    void Start()
+    /// <summary>
+    /// Manually teleport the player to a specific anchor
+    /// </summary>
+    public class TeleportPlayer : MonoBehaviour
     {
-        Teleport(); // Teleport the player when the scene starts
-    }
+        [Tooltip("The anchor the player is teleported to")]
+        public UnityEngine.XR.Interaction.Toolkit.Locomotion.Teleportation.TeleportationAnchor anchor = null;
 
-    public void Teleport()
-    {
-        if(anchor && provider)
+        [Tooltip("The provider used to request the teleportation")]
+        public UnityEngine.XR.Interaction.Toolkit.Locomotion.Teleportation.TeleportationProvider provider = null;
+
+        void Start()
         {
-            UnityEngine.XR.Interaction.Toolkit.Locomotion.Teleportation.TeleportRequest request = CreateRequest();
-            provider.QueueTeleportRequest(request);
+            Teleport(); // Teleport the player when the scene starts
         }
-    }
 
-    private UnityEngine.XR.Interaction.Toolkit.Locomotion.Teleportation.TeleportRequest CreateRequest()
-    {
-        Transform anchorTransform = anchor.teleportAnchorTransform;
-
-        UnityEngine.XR.Interaction.Toolkit.Locomotion.Teleportation.TeleportRequest request = new UnityEngine.XR.Interaction.Toolkit.Locomotion.Teleportation.TeleportRequest()
+        public void Teleport()
         {
-            requestTime = Time.time,
-            matchOrientation = anchor.matchOrientation,
+            if(anchor && provider)
+            {
+                UnityEngine.XR.Interaction.Toolkit.Locomotion.Teleportation.TeleportRequest request = CreateRequest();
+                provider.QueueTeleportRequest(request);
+            }
+        }
 
-            destinationPosition = anchorTransform.position,
-            destinationRotation = anchorTransform.rotation
-        };
+        private UnityEngine.XR.Interaction.Toolkit.Locomotion.Teleportation.TeleportRequest CreateRequest()
+        {
+            Transform anchorTransform = anchor.teleportAnchorTransform;
 
-        return request;
+            UnityEngine.XR.Interaction.Toolkit.Locomotion.Teleportation.TeleportRequest request = new UnityEngine.XR.Interaction.Toolkit.Locomotion.Teleportation.TeleportRequest()
+            {
+                requestTime = Time.time,
+                matchOrientation = anchor.matchOrientation,
+
+                destinationPosition = anchorTransform.position,
+                destinationRotation = anchorTransform.rotation
+            };
+
+            return request;
+        }
     }
 }
