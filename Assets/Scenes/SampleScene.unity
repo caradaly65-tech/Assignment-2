@@ -481,7 +481,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0ad34abafad169848a38072baa96cdb2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Unity.XR.Interaction.Toolkit::UnityEngine.XR.Interaction.Toolkit.Interactables.XRGrabInteractable
-  m_InteractionManager: {fileID: 0}
+  m_InteractionManager: {fileID: 1896448464}
   m_Colliders: []
   m_InteractionLayers:
     m_Bits: 4
@@ -767,7 +767,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0ad34abafad169848a38072baa96cdb2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Unity.XR.Interaction.Toolkit::UnityEngine.XR.Interaction.Toolkit.Interactables.XRGrabInteractable
-  m_InteractionManager: {fileID: 0}
+  m_InteractionManager: {fileID: 1896448464}
   m_Colliders: []
   m_InteractionLayers:
     m_Bits: 16
@@ -1415,7 +1415,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0ad34abafad169848a38072baa96cdb2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Unity.XR.Interaction.Toolkit::UnityEngine.XR.Interaction.Toolkit.Interactables.XRGrabInteractable
-  m_InteractionManager: {fileID: 0}
+  m_InteractionManager: {fileID: 1896448464}
   m_Colliders: []
   m_InteractionLayers:
     m_Bits: 4
@@ -1599,7 +1599,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0ad34abafad169848a38072baa96cdb2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Unity.XR.Interaction.Toolkit::UnityEngine.XR.Interaction.Toolkit.Interactables.XRGrabInteractable
-  m_InteractionManager: {fileID: 0}
+  m_InteractionManager: {fileID: 1896448464}
   m_Colliders: []
   m_InteractionLayers:
     m_Bits: 4
@@ -1774,10 +1774,30 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 921028623}
     m_Modifications:
+    - target: {fileID: 139356573334815777, guid: b33cc5a78131c8446aec8e49c3b760ee, type: 3}
+      propertyPath: m_InteractionManager
+      value: 
+      objectReference: {fileID: 1896448464}
+    - target: {fileID: 1112799676055543977, guid: b33cc5a78131c8446aec8e49c3b760ee, type: 3}
+      propertyPath: m_InteractionManager
+      value: 
+      objectReference: {fileID: 1896448464}
+    - target: {fileID: 1120716937739151762, guid: b33cc5a78131c8446aec8e49c3b760ee, type: 3}
+      propertyPath: m_InteractionManager
+      value: 
+      objectReference: {fileID: 1896448464}
+    - target: {fileID: 1550917230395160280, guid: b33cc5a78131c8446aec8e49c3b760ee, type: 3}
+      propertyPath: m_InteractionManager
+      value: 
+      objectReference: {fileID: 1896448464}
     - target: {fileID: 2345511518245276826, guid: b33cc5a78131c8446aec8e49c3b760ee, type: 3}
       propertyPath: m_Name
       value: Cardboard Box (Clothes)
       objectReference: {fileID: 0}
+    - target: {fileID: 2388208364198987557, guid: b33cc5a78131c8446aec8e49c3b760ee, type: 3}
+      propertyPath: m_InteractionManager
+      value: 
+      objectReference: {fileID: 1896448464}
     - target: {fileID: 3029608265845265474, guid: b33cc5a78131c8446aec8e49c3b760ee, type: 3}
       propertyPath: m_UseLimits
       value: 1
@@ -1794,6 +1814,10 @@ PrefabInstance:
       propertyPath: m_Layer
       value: 7
       objectReference: {fileID: 0}
+    - target: {fileID: 4096697681238895330, guid: b33cc5a78131c8446aec8e49c3b760ee, type: 3}
+      propertyPath: m_InteractionManager
+      value: 
+      objectReference: {fileID: 1896448464}
     - target: {fileID: 5849907745649685641, guid: b33cc5a78131c8446aec8e49c3b760ee, type: 3}
       propertyPath: m_Layer
       value: 7
@@ -1842,6 +1866,14 @@ PrefabInstance:
       propertyPath: m_Layer
       value: 7
       objectReference: {fileID: 0}
+    - target: {fileID: 8517725124674268387, guid: b33cc5a78131c8446aec8e49c3b760ee, type: 3}
+      propertyPath: m_InteractionManager
+      value: 
+      objectReference: {fileID: 1896448464}
+    - target: {fileID: 8729259720729406323, guid: b33cc5a78131c8446aec8e49c3b760ee, type: 3}
+      propertyPath: m_InteractionManager
+      value: 
+      objectReference: {fileID: 1896448464}
     m_RemovedComponents:
     - {fileID: 4106582024538046189, guid: b33cc5a78131c8446aec8e49c3b760ee, type: 3}
     m_RemovedGameObjects: []
@@ -1920,7 +1952,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0ad34abafad169848a38072baa96cdb2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Unity.XR.Interaction.Toolkit::UnityEngine.XR.Interaction.Toolkit.Interactables.XRGrabInteractable
-  m_InteractionManager: {fileID: 0}
+  m_InteractionManager: {fileID: 1896448464}
   m_Colliders: []
   m_InteractionLayers:
     m_Bits: 1
@@ -2104,7 +2136,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0ad34abafad169848a38072baa96cdb2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Unity.XR.Interaction.Toolkit::UnityEngine.XR.Interaction.Toolkit.Interactables.XRGrabInteractable
-  m_InteractionManager: {fileID: 0}
+  m_InteractionManager: {fileID: 1896448464}
   m_Colliders: []
   m_InteractionLayers:
     m_Bits: 4
@@ -2849,7 +2881,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0ad34abafad169848a38072baa96cdb2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Unity.XR.Interaction.Toolkit::UnityEngine.XR.Interaction.Toolkit.Interactables.XRGrabInteractable
-  m_InteractionManager: {fileID: 0}
+  m_InteractionManager: {fileID: 1896448464}
   m_Colliders: []
   m_InteractionLayers:
     m_Bits: 4
@@ -3122,7 +3154,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0ad34abafad169848a38072baa96cdb2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Unity.XR.Interaction.Toolkit::UnityEngine.XR.Interaction.Toolkit.Interactables.XRGrabInteractable
-  m_InteractionManager: {fileID: 0}
+  m_InteractionManager: {fileID: 1896448464}
   m_Colliders: []
   m_InteractionLayers:
     m_Bits: 4
@@ -3517,6 +3549,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 921028623}
     m_Modifications:
+    - target: {fileID: 321657151777131575, guid: 57c9acc510ae1fb4bb6a617279d6e71b, type: 3}
+      propertyPath: m_InteractionManager
+      value: 
+      objectReference: {fileID: 1896448464}
+    - target: {fileID: 821704424147733415, guid: 57c9acc510ae1fb4bb6a617279d6e71b, type: 3}
+      propertyPath: m_InteractionManager
+      value: 
+      objectReference: {fileID: 1896448464}
     - target: {fileID: 1035965959197560085, guid: 57c9acc510ae1fb4bb6a617279d6e71b, type: 3}
       propertyPath: m_Layer
       value: 6
@@ -3617,6 +3657,10 @@ PrefabInstance:
       propertyPath: m_Layer
       value: 6
       objectReference: {fileID: 0}
+    - target: {fileID: 5010301706399468966, guid: 57c9acc510ae1fb4bb6a617279d6e71b, type: 3}
+      propertyPath: m_InteractionManager
+      value: 
+      objectReference: {fileID: 1896448464}
     - target: {fileID: 5470041617037493110, guid: 57c9acc510ae1fb4bb6a617279d6e71b, type: 3}
       propertyPath: m_Layer
       value: 6
@@ -3649,6 +3693,10 @@ PrefabInstance:
       propertyPath: m_Layer
       value: 6
       objectReference: {fileID: 0}
+    - target: {fileID: 6662742309112832097, guid: 57c9acc510ae1fb4bb6a617279d6e71b, type: 3}
+      propertyPath: m_InteractionManager
+      value: 
+      objectReference: {fileID: 1896448464}
     - target: {fileID: 6736630673539813967, guid: 57c9acc510ae1fb4bb6a617279d6e71b, type: 3}
       propertyPath: m_Layer
       value: 6
@@ -3665,6 +3713,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Cardboard Box (Office)
       objectReference: {fileID: 0}
+    - target: {fileID: 7554710377379664284, guid: 57c9acc510ae1fb4bb6a617279d6e71b, type: 3}
+      propertyPath: m_InteractionManager
+      value: 
+      objectReference: {fileID: 1896448464}
     - target: {fileID: 7712443273429526870, guid: 57c9acc510ae1fb4bb6a617279d6e71b, type: 3}
       propertyPath: m_Layer
       value: 6
@@ -3677,6 +3729,14 @@ PrefabInstance:
       propertyPath: m_Layer
       value: 6
       objectReference: {fileID: 0}
+    - target: {fileID: 8224482654257776621, guid: 57c9acc510ae1fb4bb6a617279d6e71b, type: 3}
+      propertyPath: m_InteractionManager
+      value: 
+      objectReference: {fileID: 1896448464}
+    - target: {fileID: 8277572217297227478, guid: 57c9acc510ae1fb4bb6a617279d6e71b, type: 3}
+      propertyPath: m_InteractionManager
+      value: 
+      objectReference: {fileID: 1896448464}
     - target: {fileID: 8480876030649483514, guid: 57c9acc510ae1fb4bb6a617279d6e71b, type: 3}
       propertyPath: m_Layer
       value: 6
@@ -3705,6 +3765,10 @@ PrefabInstance:
       propertyPath: m_Layer
       value: 6
       objectReference: {fileID: 0}
+    - target: {fileID: 8988435119822644069, guid: 57c9acc510ae1fb4bb6a617279d6e71b, type: 3}
+      propertyPath: m_InteractionManager
+      value: 
+      objectReference: {fileID: 1896448464}
     m_RemovedComponents:
     - {fileID: 5021457067924806057, guid: 57c9acc510ae1fb4bb6a617279d6e71b, type: 3}
     m_RemovedGameObjects: []
@@ -3909,7 +3973,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0ad34abafad169848a38072baa96cdb2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Unity.XR.Interaction.Toolkit::UnityEngine.XR.Interaction.Toolkit.Interactables.XRGrabInteractable
-  m_InteractionManager: {fileID: 0}
+  m_InteractionManager: {fileID: 1896448464}
   m_Colliders: []
   m_InteractionLayers:
     m_Bits: 1
@@ -4435,7 +4499,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0ad34abafad169848a38072baa96cdb2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Unity.XR.Interaction.Toolkit::UnityEngine.XR.Interaction.Toolkit.Interactables.XRGrabInteractable
-  m_InteractionManager: {fileID: 0}
+  m_InteractionManager: {fileID: 1896448464}
   m_Colliders: []
   m_InteractionLayers:
     m_Bits: 4
@@ -4619,7 +4683,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0ad34abafad169848a38072baa96cdb2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Unity.XR.Interaction.Toolkit::UnityEngine.XR.Interaction.Toolkit.Interactables.XRGrabInteractable
-  m_InteractionManager: {fileID: 0}
+  m_InteractionManager: {fileID: 1896448464}
   m_Colliders: []
   m_InteractionLayers:
     m_Bits: 2
@@ -4965,7 +5029,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0ad34abafad169848a38072baa96cdb2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Unity.XR.Interaction.Toolkit::UnityEngine.XR.Interaction.Toolkit.Interactables.XRGrabInteractable
-  m_InteractionManager: {fileID: 0}
+  m_InteractionManager: {fileID: 1896448464}
   m_Colliders: []
   m_InteractionLayers:
     m_Bits: 4
@@ -5149,7 +5213,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0ad34abafad169848a38072baa96cdb2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Unity.XR.Interaction.Toolkit::UnityEngine.XR.Interaction.Toolkit.Interactables.XRGrabInteractable
-  m_InteractionManager: {fileID: 0}
+  m_InteractionManager: {fileID: 1896448464}
   m_Colliders: []
   m_InteractionLayers:
     m_Bits: 32
@@ -5333,7 +5397,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0ad34abafad169848a38072baa96cdb2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Unity.XR.Interaction.Toolkit::UnityEngine.XR.Interaction.Toolkit.Interactables.XRGrabInteractable
-  m_InteractionManager: {fileID: 0}
+  m_InteractionManager: {fileID: 1896448464}
   m_Colliders: []
   m_InteractionLayers:
     m_Bits: 8
@@ -5587,7 +5651,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0ad34abafad169848a38072baa96cdb2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Unity.XR.Interaction.Toolkit::UnityEngine.XR.Interaction.Toolkit.Interactables.XRGrabInteractable
-  m_InteractionManager: {fileID: 0}
+  m_InteractionManager: {fileID: 1896448464}
   m_Colliders: []
   m_InteractionLayers:
     m_Bits: 4
@@ -5833,7 +5897,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0ad34abafad169848a38072baa96cdb2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Unity.XR.Interaction.Toolkit::UnityEngine.XR.Interaction.Toolkit.Interactables.XRGrabInteractable
-  m_InteractionManager: {fileID: 0}
+  m_InteractionManager: {fileID: 1896448464}
   m_Colliders: []
   m_InteractionLayers:
     m_Bits: 4
@@ -6044,7 +6108,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0ad34abafad169848a38072baa96cdb2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Unity.XR.Interaction.Toolkit::UnityEngine.XR.Interaction.Toolkit.Interactables.XRGrabInteractable
-  m_InteractionManager: {fileID: 0}
+  m_InteractionManager: {fileID: 1896448464}
   m_Colliders: []
   m_InteractionLayers:
     m_Bits: 8
@@ -6228,7 +6292,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0ad34abafad169848a38072baa96cdb2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Unity.XR.Interaction.Toolkit::UnityEngine.XR.Interaction.Toolkit.Interactables.XRGrabInteractable
-  m_InteractionManager: {fileID: 0}
+  m_InteractionManager: {fileID: 1896448464}
   m_Colliders: []
   m_InteractionLayers:
     m_Bits: 4
@@ -6637,7 +6701,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0ad34abafad169848a38072baa96cdb2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Unity.XR.Interaction.Toolkit::UnityEngine.XR.Interaction.Toolkit.Interactables.XRGrabInteractable
-  m_InteractionManager: {fileID: 0}
+  m_InteractionManager: {fileID: 1896448464}
   m_Colliders: []
   m_InteractionLayers:
     m_Bits: 4
@@ -6972,7 +7036,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0ad34abafad169848a38072baa96cdb2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Unity.XR.Interaction.Toolkit::UnityEngine.XR.Interaction.Toolkit.Interactables.XRGrabInteractable
-  m_InteractionManager: {fileID: 0}
+  m_InteractionManager: {fileID: 1896448464}
   m_Colliders: []
   m_InteractionLayers:
     m_Bits: 1
@@ -7342,7 +7406,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0ad34abafad169848a38072baa96cdb2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Unity.XR.Interaction.Toolkit::UnityEngine.XR.Interaction.Toolkit.Interactables.XRGrabInteractable
-  m_InteractionManager: {fileID: 0}
+  m_InteractionManager: {fileID: 1896448464}
   m_Colliders: []
   m_InteractionLayers:
     m_Bits: 4
@@ -7526,7 +7590,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0ad34abafad169848a38072baa96cdb2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Unity.XR.Interaction.Toolkit::UnityEngine.XR.Interaction.Toolkit.Interactables.XRGrabInteractable
-  m_InteractionManager: {fileID: 0}
+  m_InteractionManager: {fileID: 1896448464}
   m_Colliders: []
   m_InteractionLayers:
     m_Bits: 16
@@ -7710,7 +7774,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0ad34abafad169848a38072baa96cdb2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Unity.XR.Interaction.Toolkit::UnityEngine.XR.Interaction.Toolkit.Interactables.XRGrabInteractable
-  m_InteractionManager: {fileID: 0}
+  m_InteractionManager: {fileID: 1896448464}
   m_Colliders: []
   m_InteractionLayers:
     m_Bits: 4
@@ -7894,7 +7958,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0ad34abafad169848a38072baa96cdb2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Unity.XR.Interaction.Toolkit::UnityEngine.XR.Interaction.Toolkit.Interactables.XRGrabInteractable
-  m_InteractionManager: {fileID: 0}
+  m_InteractionManager: {fileID: 1896448464}
   m_Colliders: []
   m_InteractionLayers:
     m_Bits: 4
@@ -8240,7 +8304,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0ad34abafad169848a38072baa96cdb2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Unity.XR.Interaction.Toolkit::UnityEngine.XR.Interaction.Toolkit.Interactables.XRGrabInteractable
-  m_InteractionManager: {fileID: 0}
+  m_InteractionManager: {fileID: 1896448464}
   m_Colliders: []
   m_InteractionLayers:
     m_Bits: 4
@@ -8869,6 +8933,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 2700564225979824221, guid: 5181f08924f679e45b2636cef24e5e91, type: 3}
+      propertyPath: m_InteractionManager
+      value: 
+      objectReference: {fileID: 1896448464}
+    - target: {fileID: 3056768162091843533, guid: 5181f08924f679e45b2636cef24e5e91, type: 3}
+      propertyPath: m_InteractionManager
+      value: 
+      objectReference: {fileID: 1896448464}
     - target: {fileID: 4473185147514408889, guid: 5181f08924f679e45b2636cef24e5e91, type: 3}
       propertyPath: m_Layer
       value: 8
@@ -8877,6 +8949,30 @@ PrefabInstance:
       propertyPath: m_Layer
       value: 8
       objectReference: {fileID: 0}
+    - target: {fileID: 5101076465491567206, guid: 5181f08924f679e45b2636cef24e5e91, type: 3}
+      propertyPath: m_InteractionManager
+      value: 
+      objectReference: {fileID: 1896448464}
+    - target: {fileID: 5953834665536802975, guid: 5181f08924f679e45b2636cef24e5e91, type: 3}
+      propertyPath: m_InteractionManager
+      value: 
+      objectReference: {fileID: 1896448464}
+    - target: {fileID: 6646794549156082711, guid: 5181f08924f679e45b2636cef24e5e91, type: 3}
+      propertyPath: m_InteractionManager
+      value: 
+      objectReference: {fileID: 1896448464}
+    - target: {fileID: 6684128101979536684, guid: 5181f08924f679e45b2636cef24e5e91, type: 3}
+      propertyPath: m_InteractionManager
+      value: 
+      objectReference: {fileID: 1896448464}
+    - target: {fileID: 7752165899950341724, guid: 5181f08924f679e45b2636cef24e5e91, type: 3}
+      propertyPath: m_InteractionManager
+      value: 
+      objectReference: {fileID: 1896448464}
+    - target: {fileID: 8244898906814813083, guid: 5181f08924f679e45b2636cef24e5e91, type: 3}
+      propertyPath: m_InteractionManager
+      value: 
+      objectReference: {fileID: 1896448464}
     - target: {fileID: 8341708063981328420, guid: 5181f08924f679e45b2636cef24e5e91, type: 3}
       propertyPath: m_Name
       value: Cardboard Box (Paintings)
@@ -8951,7 +9047,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0ad34abafad169848a38072baa96cdb2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Unity.XR.Interaction.Toolkit::UnityEngine.XR.Interaction.Toolkit.Interactables.XRGrabInteractable
-  m_InteractionManager: {fileID: 0}
+  m_InteractionManager: {fileID: 1896448464}
   m_Colliders: []
   m_InteractionLayers:
     m_Bits: 1
@@ -9613,7 +9709,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0ad34abafad169848a38072baa96cdb2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Unity.XR.Interaction.Toolkit::UnityEngine.XR.Interaction.Toolkit.Interactables.XRGrabInteractable
-  m_InteractionManager: {fileID: 0}
+  m_InteractionManager: {fileID: 1896448464}
   m_Colliders: []
   m_InteractionLayers:
     m_Bits: 4
